@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hospital & Clínica VET | Veterinaria 24 horas en Danlí</title>
+<meta name="description" content="Hospital & Clínica VET en Plaza Las Palmas, Colonia El Zarzal, Danlí. Consulta, cirugía, ultrasonido, laboratorio, profilaxis dental, estética canina, taxi pet y emergencias 24 horas.">
+<meta name="theme-color" content="#0a5fb4">
+<meta property="og:title" content="Hospital & Clínica VET, Danlí">
+<meta property="og:description" content="Emergencias 24 horas, cirugía, estética canina y taxi pet.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8fc;--surface:#fff;--navy:#0b2f57;--blue:#0a5fb4;--cyan:#12c3e6;--text:#14263d;--muted:#5a6b80;--line:#dbe7f2;--r:14px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito Sans",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,sans-serif;line-height:1.08;color:var(--navy)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:auto}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.35rem;border-radius:10px;font-weight:800;text-decoration:none;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.btn-wa{background:#1fae5b;color:#fff;box-shadow:0 10px 24px -10px #1fae5b}
+.btn-em{background:var(--navy);color:#fff}
+.btn-ghost{border:2px solid var(--line);background:#fff;color:var(--navy)}
+.kicker{font-weight:800;color:var(--blue);letter-spacing:.04em;font-size:.95rem;display:flex;align-items:center;gap:.6rem}
+.kicker::before{content:"";width:28px;height:3px;background:var(--cyan);border-radius:3px}
+
+/* ---------- intro ---------- */
+#intro{position:fixed;inset:0;z-index:100;background:#fff;display:grid;place-items:center;transition:clip-path 1s cubic-bezier(.77,0,.18,1)}
+#intro.out{clip-path:circle(0% at 50% 45%)}
+#intro .box{text-align:center;width:min(520px,88vw)}
+#intro img{width:150px;margin:auto;animation:pop .9s cubic-bezier(.34,1.56,.64,1) both}
+#intro svg{width:100%;height:70px;margin-top:-6px}
+#intro path{fill:none;stroke:url(#g);stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 1.5s .4s ease-in-out forwards}
+#intro h1{font-size:clamp(1.6rem,5vw,2.4rem);opacity:0;animation:up .7s 1.1s forwards}
+#intro p{color:var(--muted);font-weight:700;opacity:0;animation:up .7s 1.35s forwards}
+@keyframes pop{from{transform:scale(.3) rotate(-20deg);opacity:0}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ---------- nav ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:1.5rem;height:72px}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-family:Fredoka,sans-serif;font-weight:700;color:var(--navy);font-size:1.15rem;line-height:1}
+.brand img{width:46px}
+.brand small{display:block;font-family:"Nunito Sans";font-weight:600;color:var(--muted);font-size:.72rem;margin-top:3px}
+nav{margin-left:auto;display:flex;gap:1.4rem;font-weight:700;font-size:.95rem}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--blue)}
+header .btn{padding:.6rem 1rem}
+@media(max-width:900px){nav{display:none}header .btn span{display:none}header .btn{margin-left:auto}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:4.5rem 0 5rem;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-12vw;top:-10vw;width:60vw;height:60vw;border-radius:50%;background:radial-gradient(circle,#cfeefa 0,#e7f3fb 45%,transparent 70%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:3.5rem;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.5rem);margin:1rem 0 1.2rem}
+.hero h1 b{color:var(--blue);font-weight:700}
+.hero .lead{font-size:1.15rem;color:var(--muted);max-width:33rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:2rem 0 2.2rem}
+.facts{display:flex;flex-wrap:wrap;gap:1.8rem;border-top:1px solid var(--line);padding-top:1.4rem}
+.facts div{font-weight:800;color:var(--navy);font-size:1.05rem}
+.facts span{display:block;font-weight:600;color:var(--muted);font-size:.85rem}
+.photo{position:relative}
+.photo>img{border-radius:28px 28px 28px 120px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 40px 80px -40px #0b2f5788}
+.float{position:absolute;background:#fff;border-radius:var(--r);padding:.9rem 1.1rem;box-shadow:0 20px 40px -20px #0b2f5766;display:flex;gap:.75rem;align-items:center;font-weight:800;color:var(--navy);line-height:1.2}
+.float small{display:block;color:var(--muted);font-weight:600}
+.float .dot{width:12px;height:12px;border-radius:50%;background:#ff4d5e;box-shadow:0 0 0 0 #ff4d5e88;animation:ping 1.6s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px #ff4d5e00}100%{box-shadow:0 0 0 0 #ff4d5e00}}
+.f1{left:-2.2rem;bottom:3rem}.f2{right:-1rem;top:2rem}
+.f2 img{width:38px}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{padding-top:2.5rem}.f1{left:.8rem;bottom:1rem}.f2{right:.8rem;top:1rem}}
+
+/* ---------- ECG signature ---------- */
+.ecg{height:60px;width:100%;display:block}
+.ecg path{fill:none;stroke:var(--cyan);stroke-width:3;stroke-linecap:round;stroke-dasharray:2400;stroke-dashoffset:2400;transition:stroke-dashoffset 2.2s ease-in-out}
+.ecg.in path{stroke-dashoffset:0}
+
+/* ---------- sections ---------- */
+section{padding:5.5rem 0}
+.head{max-width:40rem;margin-bottom:2.8rem}
+.head h2{font-size:clamp(2rem,4vw,3rem);margin:.7rem 0 .8rem}
+.head p{color:var(--muted);font-size:1.08rem}
+
+/* médicos: mosaico asimétrico */
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:220px;gap:16px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;background:var(--navy);color:#fff}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.05)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#071d36e6)}
+.tile div{position:absolute;left:1.2rem;right:1.2rem;bottom:1.1rem;z-index:1}
+.tile h3{color:#fff;font-size:1.35rem}
+.tile p{font-size:.93rem;opacity:.88;margin-top:.25rem}
+.t1{grid-column:span 3;grid-row:span 2}.t2{grid-column:span 3}.t3{grid-column:span 3}
+.t4,.t5,.t6{grid-column:span 2;grid-row:span 1}
+.tile.text{background:linear-gradient(140deg,var(--blue),var(--cyan))}
+.tile.text::after{display:none}
+.tile.text div{top:1.3rem}
+@media(max-width:900px){.mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.t1{grid-column:span 2}.t2,.t3{grid-column:span 2}.t4,.t5,.t6{grid-column:span 1}}
+@media(max-width:520px){.mosaic{grid-template-columns:1fr}.tile{grid-column:span 1!important;grid-row:span 1!important}}
+
+/* dental band */
+.dental{background:#fff;border-block:1px solid var(--line)}
+.dental .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.dental img{border-radius:var(--r);box-shadow:0 30px 60px -35px #0b2f5788}
+.checks{list-style:none;padding:0;margin-top:1.4rem;display:grid;gap:.7rem}
+.checks li{display:flex;gap:.7rem;font-weight:700}
+.checks svg{flex:none;width:22px;height:22px;color:var(--cyan);margin-top:2px}
+@media(max-width:900px){.dental .wrap{grid-template-columns:1fr}}
+
+/* estética */
+.spa .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+.spa .menu{display:grid;gap:1.2rem;margin-top:1.6rem}
+.menu-item{background:#fff;border:1px solid var(--line);border-left:4px solid var(--cyan);border-radius:10px;padding:1rem 1.2rem}
+.menu-item h3{font-size:1.2rem}
+.menu-item p{color:var(--muted);font-size:.96rem}
+.spa .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
+.spa .pics img{border-radius:var(--r);object-fit:cover;width:100%;height:100%}
+.spa .pics .wide{grid-column:span 2}
+.spa .pics .tall{aspect-ratio:1}
+@media(max-width:900px){.spa .wrap{grid-template-columns:1fr}}
+
+/* domicilio: banda oscura */
+.home{background:var(--navy);color:#dbe9f7;position:relative;overflow:hidden}
+.home h2,.home h3{color:#fff}
+.home .head p{color:#a9c2dc}
+.home .kicker{color:var(--cyan)}
+.duo{display:grid;grid-template-columns:1.2fr .8fr;gap:20px}
+.card{background:#0f3c6d;border:1px solid #1d4f86;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;object-position:center 70%}
+.card .in{padding:1.5rem}
+.card h3{font-size:1.6rem;margin-bottom:.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.3rem}
+.tags span{background:#0b2f57;border:1px solid #2a5f99;border-radius:6px;padding:.3rem .7rem;font-weight:700;font-size:.88rem}
+.card a{color:var(--cyan);font-weight:800;text-decoration:none;font-size:1.25rem}
+@media(max-width:900px){.duo{grid-template-columns:1fr}}
+
+/* bovinos: split invertido */
+.field .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center}
+.field .big{font-family:Fredoka,sans-serif;font-size:clamp(3rem,7vw,5.5rem);color:var(--blue);line-height:1}
+.field img{border-radius:var(--r);max-height:520px;width:100%;object-fit:cover;object-position:top}
+@media(max-width:900px){.field .wrap{grid-template-columns:1fr}}
+
+/* contacto */
+.contact{background:#fff;border-top:1px solid var(--line)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.hours{display:grid;gap:1rem;margin:1.5rem 0}
+.hours div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dashed var(--line);padding-bottom:.8rem;font-weight:700}
+.hours div span:last-child{color:var(--blue);text-align:right}
+.phones{display:grid;gap:.7rem;margin-top:1.5rem}
+.phones a{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:800;font-size:1.15rem;color:var(--navy);transition:border-color .2s,background .2s}
+.phones a:hover{border-color:var(--cyan);background:#f3fbfe}
+.phones small{display:block;font-weight:600;font-size:.82rem;color:var(--muted)}
+.map{border-radius:var(--r);overflow:hidden;min-height:420px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:420px;border:0}
+@media(max-width:900px){.contact .wrap{grid-template-columns:1fr}}
+
+footer{background:#071d36;color:#9fb6cf;padding:3rem 0 2rem;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;align-items:center}
+footer .brand{color:#fff}
+footer .brand img{background:#fff;border-radius:10px;padding:3px}
+footer a{color:#fff}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#1fae5b;display:grid;place-items:center;box-shadow:0 12px 30px -8px #0008}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#intro{display:none}.ecg path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+
+<div id="intro" aria-hidden="true">
+  <div class="box">
+    <img src="img/logo.webp" alt="">
+    <svg viewBox="0 0 520 70"><defs><linearGradient id="g"><stop offset="0" stop-color="#12c3e6"/><stop offset="1" stop-color="#0a5fb4"/></linearGradient></defs>
+      <path d="M0 40 H170 l12 -14 l12 14 h18 l14 -36 l18 64 l14 -40 l10 12 h22 l12 -10 l12 10 H520"/></svg>
+    <h1>Hospital &amp; Clínica VET</h1>
+    <p>Danlí · Emergencias 24 horas</p>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.webp" alt="Logo Hospital & Clínica VET"><div>Hospital &amp; Clínica VET<small>Danlí, El Paraíso</small></div></a>
+    <nav><a href="#servicios">Servicios</a><a href="#estetica">Estética</a><a href="#domicilio">A domicilio</a><a href="#contacto">Horario y ubicación</a></nav>
+    <a class="btn btn-wa" href="https://wa.me/50433115400?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span>Agendar cita</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="kicker rv">Plaza Las Palmas, Colonia El Zarzal, Danlí</p>
+      <h1 class="rv">Tu peludo, en manos que lo <b>cuidan</b> de día y de noche.</h1>
+      <p class="lead rv">Consulta, cirugía, ultrasonido, laboratorio y estética canina en un mismo lugar. Y si no podés venir, vamos por él.</p>
+      <div class="cta rv">
+        <a class="btn btn-wa" href="https://wa.me/50433115400?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Agendar por WhatsApp</a>
+        <a class="btn btn-em" href="tel:+50495922406"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>Emergencia: 9592-2406</a>
+      </div>
+      <div class="facts rv">
+        <div>24 / 7<span>Emergencias todos los días</span></div>
+        <div>Lun a Sáb<span>8:00 a.m. a 6:00 p.m.</span></div>
+        <div>Taxi pet<span>Te lo recogemos y lo llevamos</span></div>
+      </div>
+    </div>
+    <div class="photo rv">
+      <img src="img/hero.webp" alt="Médico veterinario con un gato naranja en la clínica" fetchpriority="high">
+      <div class="float f1"><i class="dot"></i><div>Emergencias abiertas<small>Lunes a domingo, 24 horas</small></div></div>
+      <div class="float f2"><img src="img/logo.webp" alt=""><div>Perros, gatos,<small>aves y bovinos</small></div></div>
+    </div>
+  </div>
+</section>
+
+<svg class="ecg" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34 H520 l14 -14 l14 14 h20 l16 -30 l20 52 l16 -36 l12 14 h24 l14 -10 l14 10 H1200"/></svg>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="head rv"><p class="kicker">Servicios médicos</p><h2>Medicina completa, sin tener que ir a otra ciudad.</h2><p>Diagnóstico con equipo propio, cirugía y seguimiento por el mismo equipo que conoce a tu mascota.</p></div>
+    <div class="mosaic">
+      <article class="tile t1 rv"><img src="img/equipo.webp" alt="Equipo veterinario con un pug en la sala de cirugía" loading="lazy"><div><h3>Consulta y cirugía</h3><p>Quirófano equipado, anestesia monitoreada y hospitalización.</p></div></article>
+      <article class="tile t2 rv"><img src="img/ultrasonido.webp" alt="Veterinarios realizando un ultrasonido" loading="lazy" style="object-position:center 40%"><div><h3>Ultrasonido</h3><p>Imagen en el momento para un diagnóstico más rápido.</p></div></article>
+      <article class="tile t3 rv"><img src="img/laboratorio.webp" alt="Veterinaria revisando muestras en el microscopio" loading="lazy"><div><h3>Laboratorio clínico</h3><p>Exámenes de sangre, heces y piel sin salir de la clínica.</p></div></article>
+      <article class="tile t4 rv"><img src="img/aves.webp" alt="Veterinarios atendiendo un loro" loading="lazy"><div><h3>Aves y exóticos</h3><p>También atendemos loros y otras especies.</p></div></article>
+      <article class="tile t5 rv"><img src="img/partos.webp" alt="Veterinario atendiendo a una perra con sus cachorros recién nacidos" loading="lazy" style="object-position:center 60%"><div><h3>Partos y neonatos</h3><p>Acompañamos a la mamá y a los cachorros.</p></div></article>
+      <article class="tile t6 text rv"><div><h3>Farmacia veterinaria</h3><p>Medicamentos, desparasitantes, suplementos, alimentos y accesorios. También a domicilio.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="dental">
+  <div class="wrap">
+    <img class="rv" src="img/dental.webp" alt="Antes y después de una profilaxis dental en un gato" loading="lazy">
+    <div class="rv">
+      <p class="kicker">Profilaxis dental</p>
+      <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.7rem 0 .8rem">Una boca sana es una mascota que come, juega y vive más.</h2>
+      <p style="color:var(--muted)">Una acción preventiva para garantizar la salud bucal de tu mascota. Retiramos el sarro, revisamos encías y piezas, y te decimos cómo mantenerlo en casa.</p>
+      <ul class="checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Elimina el mal aliento y el sarro acumulado</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Previene infecciones y pérdida de piezas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 12l5 5L20 7"/></svg>Para perros y gatos</li>
+      </ul>
+      <div class="cta" style="margin-bottom:0"><a class="btn btn-wa" href="https://wa.me/50433115400?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20profilaxis%20dental" target="_blank" rel="noopener">Preguntar por profilaxis</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="spa" id="estetica">
+  <div class="wrap">
+    <div>
+      <div class="head rv" style="margin-bottom:0"><p class="kicker">Estética canina</p><h2>Sale bañado, peinado y feliz.</h2><p>Grooming para tu peludito con productos adecuados para su piel y su tipo de pelo.</p></div>
+      <div class="menu">
+        <div class="menu-item rv"><h3>Baños</h3><p>De rutina y medicados. Incluye cepillado, limpieza de oídos y corte de uñas.</p></div>
+        <div class="menu-item rv"><h3>Cortes</h3><p>Tradicional, asiático, estilo Teddy, Kenner y deslanados.</p></div>
+        <div class="menu-item rv"><h3>Colorimetría</h3><p>Color en orejas, colas y extremidades, seguro para tu mascota.</p></div>
+        <div class="menu-item rv"><h3>Recuperación de manto</h3><p>Como Nala: pelo suave, sano y brilloso otra vez.</p></div>
+      </div>
+    </div>
+    <div class="pics">
+      <img class="wide rv" src="img/nala.webp" alt="Nala antes y después de su grooming completo" loading="lazy">
+      <img class="tall rv" src="img/grooming.webp" alt="Groomer secando a un perro blanco" loading="lazy">
+      <img class="tall rv" src="img/poodle.webp" alt="Poodle gris durante su corte" loading="lazy" style="object-position:center 30%">
+    </div>
+  </div>
+</section>
+
+<section class="home" id="domicilio">
+  <div class="wrap">
+    <div class="head rv"><p class="kicker">A domicilio</p><h2>¿Sin tiempo para llevarlo al veterinario?</h2><p>Nosotros vamos por él, lo cuidamos y lo llevamos de regreso a tu hogar.</p></div>
+    <div class="duo">
+      <article class="card rv"><img src="img/taxi.webp" alt="Vehículo de taxi pet de la veterinaria" loading="lazy" style="object-position:center 88%"><div class="in"><h3>Taxi pet</h3><p>Recogemos a tu mascota para su consulta, baño o emergencia y la devolvemos a casa.</p><div class="tags"><span>Consultas</span><span>Estética</span><span>Emergencias</span></div><a href="tel:+50495922406">9592-2406</a> · <a href="tel:+50495919870">9591-9870</a></div></article>
+      <article class="card rv"><img src="img/delivery.webp" alt="Servicio de delivery de farmacia y pedidos" loading="lazy" style="object-position:100% 62%"><div class="in"><h3>Delivery de farmacia</h3><p>Te llevamos lo que tu mascota necesita.</p><div class="tags"><span>Alimentos</span><span>Medicamentos</span><span>Desparasitantes</span><span>Accesorios</span><span>Suplementos</span></div><a href="tel:+50495922406">9592-2406</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="field">
+  <div class="wrap">
+    <div class="rv">
+      <p class="kicker">Especies mayores</p>
+      <p class="big">Cirugía de campo</p>
+      <h2 style="font-size:1.6rem;margin:.8rem 0">Para bovinos, en tu finca.</h2>
+      <p style="color:var(--muted);max-width:32rem">Llevamos el equipo quirúrgico hasta donde está tu ganado, con las mismas medidas de esterilidad que en la clínica.</p>
+      <div class="cta"><a class="btn btn-em" href="tel:+50495922406">Coordinar visita</a><a class="btn btn-ghost" href="https://wa.me/50495922406" target="_blank" rel="noopener">WhatsApp 9592-2406</a></div>
+    </div>
+    <img class="rv" src="img/bovinos.webp" alt="Cirugía de campo en bovinos" loading="lazy">
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="wrap">
+    <div class="rv">
+      <p class="kicker">Horario y ubicación</p>
+      <h2 style="font-size:clamp(2rem,4vw,3rem);margin:.7rem 0 .4rem">Visitanos en Danlí.</h2>
+      <p style="color:var(--muted)">Plaza Las Palmas, Colonia El Zarzal, Danlí.</p>
+      <div class="hours">
+        <div><span>Atención general</span><span>Lunes a sábado<br>8:00 a.m. a 6:00 p.m.</span></div>
+        <div><span>Emergencias</span><span>Lunes a domingo<br>24 horas</span></div>
+      </div>
+      <div class="phones">
+        <a href="https://wa.me/50433115400" target="_blank" rel="noopener"><span>3311-5400<small>Citas · WhatsApp y llamadas</small></span><span>WhatsApp</span></a>
+        <a href="tel:+50495922406"><span>9592-2406<small>Recepción, emergencias y taxi pet</small></span><span>Llamar</span></a>
+        <a href="tel:+50495919870"><span>9591-9870<small>Recepción y taxi pet</small></span><span>Llamar</span></a>
+      </div>
+    </div>
+    <div class="map rv"><iframe title="Mapa: Plaza Las Palmas, Colonia El Zarzal, Danlí" loading="lazy" src="https://www.google.com/maps?q=Plaza+Las+Palmas,+Colonia+El+Zarzal,+Danl%C3%AD,+Honduras&z=16&output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo.webp" alt=""><div>Hospital &amp; Clínica VET<small style="color:#9fb6cf">Plaza Las Palmas, Col. El Zarzal, Danlí</small></div></a>
+    <div>Citas <a href="https://wa.me/50433115400">3311-5400</a> · Emergencias <a href="tel:+50495922406">9592-2406</a> · <a href="tel:+50495919870">9591-9870</a></div>
+    <div>Síguenos en Facebook · © <span id="y"></span></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/50433115400?text=Hola%2C%20quiero%20agendar%20una%20cita" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const intro=document.getElementById('intro');
+const close=()=>{intro.classList.add('out');setTimeout(()=>intro.remove(),1100)};
+setTimeout(close,2600);intro.addEventListener('click',close);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv,.ecg').forEach((el,i)=>{el.style.transitionDelay=(el.classList.contains('rv')?(i%4)*80:0)+'ms';io.observe(el)});
+</script>
+</body>
+</html>
